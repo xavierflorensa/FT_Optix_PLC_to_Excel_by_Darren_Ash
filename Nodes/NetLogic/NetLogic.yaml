@@ -1,0 +1,169 @@
+Name: NetLogic
+Type: NetLogicCategoryFolder
+Children:
+- Name: XYChartExporter
+  Id: g=5267449de5b9a84016059af15057c0fd
+  Type: NetLogic
+  Children:
+  - Class: Method
+    Name: ExportXYDataToExcel
+  - Class: Method
+    Name: TestTagConnection
+  - Name: XTagPath
+    Type: BaseDataVariableType
+    DataType: String
+    Description: {"LocaleId":"en-US","Text":"This is the text path to the node (CommDrivers/EIP1/Ctrl/Program:Main/ArrayX )"}
+    Value: "CommDrivers/RAEtherNet_IPDriver1/LabPLC/Tags/Controller Tags/ArrayX"
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../Model/Settings/X_ArayPath"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: YTagPath
+    Type: BaseDataVariableType
+    DataType: String
+    Description: {"LocaleId":"en-US","Text":"This is the text path to the node (CommDrivers/EIP1/Ctrl/Program:Main/ArrayY)"}
+    Value: "CommDrivers/RAEtherNet_IPDriver1/LabPLC/Tags/Controller Tags/ArrayY"
+    Children:
+    - Name: DynamicLink
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../Model/Settings/Y_ArrayPath"
+      Children:
+      - Name: Mode
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: ChartTitle
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Process XY Response"
+  - Name: XAxisName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Time (s)  "
+  - Name: YAxisName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Pressure (PSI)"
+  - Name: XColumnHeader
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "X"
+  - Name: YColumnHeader
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Pressure_LN"
+  - Name: PenType
+    Type: BaseDataVariableType
+    DataType: String
+    Description: {"LocaleId":"en-US","Text":"Line | LineMarker | Marker | Smooth | SmoothMarker"}
+    Value: "Line"
+  - Name: PenColor
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "0"
+    Children:
+    - Name: StringFormatter1
+      Type: StringFormatter
+      Children:
+      - Name: Format
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ReferenceType: HasParameter
+        Value: {"LocaleId":"","Text":"{0:x}"}
+      - Name: ns=7;Source0
+        Type: BaseDataVariableType
+        DataType: BaseDataType
+        ReferenceType: HasSource
+        Children:
+        - Name: DynamicLink
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "../../../PenColorHex"
+          Children:
+          - Name: Mode
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            Value: 2
+      - Name: Mode
+        Type: PropertyType
+        DataType: DynamicLinkMode
+        ReferenceType: HasComponent
+        Value: 2
+  - Name: PenColorHex
+    Type: BaseDataVariableType
+    DataType: Color
+    Value: "#0fafff"
+  - Name: PenWidth
+    Type: BaseDataVariableType
+    DataType: Int32
+    Description: {"LocaleId":"en-US","Text":"2  (points; 1–6 recommended)"}
+    Value: 2
+  - Name: MarkerColor
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "0"
+    Children:
+    - Name: StringFormatter1
+      Type: StringFormatter
+      Children:
+      - Name: Format
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ReferenceType: HasParameter
+        Value: {"LocaleId":"","Text":"{0:x}"}
+      - Name: ns=7;Source0
+        Type: BaseDataVariableType
+        DataType: BaseDataType
+        ReferenceType: HasSource
+        Children:
+        - Name: DynamicLink
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "../../../MarkerColorHex"
+          Children:
+          - Name: Mode
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            Value: 2
+      - Name: Mode
+        Type: PropertyType
+        DataType: DynamicLinkMode
+        ReferenceType: HasComponent
+        Value: 2
+  - Name: MarkerColorHex
+    Type: BaseDataVariableType
+    DataType: Color
+    Value: "#eb001b"
+  - Name: MarkerSize
+    Type: BaseDataVariableType
+    DataType: Int32
+    Description: {"LocaleId":"en-US","Text":"5  (in points) "}
+    Value: 5
+  - Name: RelativeProjectPath
+    Type: BaseDataVariableType
+    DataType: String
+    Description: {"LocaleId":"en-US","Text":"res/exports   (relative to project root)  "}
+    Value: "spreadsheets/"
+  - Name: FileName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "XYChart.xlsx"
+  - Name: DataSheetName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Data"
+  - Name: SummarySheetName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Summary"
+  - Name: ExportStatus
+    Type: BaseDataVariableType
+    DataType: String
+    Description: {"LocaleId":"en-US","Text":"(written by code – read-only at runtime) "}

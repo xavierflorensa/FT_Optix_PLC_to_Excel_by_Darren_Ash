@@ -1,0 +1,14 @@
+Name: Settings
+Id: g=dabe04b437e70fa5797e01b4383e39d6
+Type: FolderType
+Children:
+- Name: X_ArayPath
+  Id: g=969054d8338635c83d993e923fb34530
+  Type: BaseDataVariableType
+  DataType: String
+  Value: "CommDrivers/RAEtherNet_IPDriver1/RAEtherNet_IPStation1/Tags/Controller Tags/ArrayX"
+- Name: Y_ArrayPath
+  Id: g=4e54cfb6e98d05f86e1ed38241f17ef4
+  Type: BaseDataVariableType
+  DataType: String
+  Value: "CommDrivers/RAEtherNet_IPDriver1/RAEtherNet_IPStation1/Tags/Controller Tags/ArrayY"

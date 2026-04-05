@@ -1,0 +1,70 @@
+Name: DataTypes
+Type: FolderType
+Children:
+- Class: DataType
+  Name: udtLogData
+  Id: g=794cfbd05023b1e71b5ee1ac078a0703
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udtLogData",
+    "DataType": {
+     "IdType": 2,
+     "Id": "794cfbd05023b1e71b5ee1ac078a0703",
+     "Namespace": 18
+    },
+    "Fields": [{
+      "Name": "TimeExpired",
+      "DataType": {
+       "Id": 10
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [600]
+     },{
+      "Name": "Pressure_psi",
+      "DataType": {
+       "Id": 10
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [600]
+     },{
+      "Name": "Pressure_LN",
+      "DataType": {
+       "Id": 10
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [600]
+     },{
+      "Name": "XchngState",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "XchngStatus",
+      "DataType": {
+       "Id": 12
+      }
+     },{
+      "Name": "DataXchgInProcess",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "CalcR2Req",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "XchngComplete",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udtLogData"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
